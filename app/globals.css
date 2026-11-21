@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #E9EEF6;
+  --panel: #FFFFFF;
+  --soft: #F2F5FA;
+  --ink: #12233D;
+  --muted: #5B6B82;
+  --line: #CFD8E5;
+  --brand: #12233D;
+  --brand-ink: #FFFFFF;
+  --accent: #F2B705;
+  --accent-ink: #2D2200;
+  --pos: #1B7F4B;
+  --neg: #B3402A;
+  --warn: #9A6A00;
+  --focus: #2F6FDB;
+  --t-salmon: #F6C7B0;
+  --t-pale: #FBE5D8;
+  --t-amber: #FFD76A;
+  --t-green: #B9DB9C;
+  --t-grey: #D5D8DE;
+  --t-blue: #C7D6EE;
+}
+
+[data-theme="dark"] {
+  --bg: #0C1524;
+  --panel: #142138;
+  --soft: #1A2A45;
+  --ink: #E7EEF9;
+  --muted: #9AABC4;
+  --line: #2A3B5B;
+  --brand: #08101D;
+  --brand-ink: #F1F5FC;
+  --accent: #F2B705;
+  --accent-ink: #2D2200;
+  --pos: #4CC38A;
+  --neg: #FF8F77;
+  --warn: #F2B705;
+  --focus: #7BA7FF;
+  --t-salmon: #5A3A33;
+  --t-pale: #4A3F3A;
+  --t-amber: #6B5416;
+  --t-green: #34502A;
+  --t-grey: #3A4252;
+  --t-blue: #2B3F63;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0C1524;
+    --panel: #142138;
+    --soft: #1A2A45;
+    --ink: #E7EEF9;
+    --muted: #9AABC4;
+    --line: #2A3B5B;
+    --brand: #08101D;
+    --brand-ink: #F1F5FC;
+    --accent: #F2B705;
+    --accent-ink: #2D2200;
+    --pos: #4CC38A;
+    --neg: #FF8F77;
+    --warn: #F2B705;
+    --focus: #7BA7FF;
+    --t-salmon: #5A3A33;
+    --t-pale: #4A3F3A;
+    --t-amber: #6B5416;
+    --t-green: #34502A;
+    --t-grey: #3A4252;
+    --t-blue: #2B3F63;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+  color: var(--ink);
+  background-color: var(--bg);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.num, td.num, th.num, .font-mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.pos { color: var(--pos); }
+.neg { color: var(--neg); }
+.warn { color: var(--warn); }
+
+[data-c="green"] { background-color: var(--t-green); }
+[data-c="salmon"] { background-color: var(--t-salmon); }
+[data-c="pale"] { background-color: var(--t-pale); }
+[data-c="amber"] { background-color: var(--t-amber); }
+[data-c="grey"] { background-color: var(--t-grey); }
+[data-c="blue"] { background-color: var(--t-blue); }
+
+/* Custom print stylesheet for invoices and ledgers */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}

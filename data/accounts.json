@@ -1,0 +1,478 @@
+{
+  "rates": {
+    "std": {
+      "items": [
+        {
+          "id": "std-1",
+          "name": "Tapal Danedar Poly Pack",
+          "g": 950,
+          "retail": 1650,
+          "trade": 1540,
+          "offer": 40,
+          "extra": 0
+        },
+        {
+          "id": "std-2",
+          "name": "Tapal Danedar Poly Pack",
+          "g": 475,
+          "retail": 850,
+          "trade": 790,
+          "offer": 20,
+          "extra": 0
+        },
+        {
+          "id": "std-3",
+          "name": "Tapal Danedar Poly Pack",
+          "g": 190,
+          "retail": 350,
+          "trade": 325,
+          "offer": 10,
+          "extra": 0
+        },
+        {
+          "id": "std-4",
+          "name": "Tapal Danedar Poly Pack",
+          "g": 95,
+          "retail": 180,
+          "trade": 168,
+          "offer": 5,
+          "extra": 0
+        },
+        {
+          "id": "std-5",
+          "name": "Vital Tea Danedar Family Pack",
+          "g": 900,
+          "retail": 1550,
+          "trade": 1445,
+          "offer": 35,
+          "extra": 0
+        },
+        {
+          "id": "std-6",
+          "name": "Vital Tea Danedar Pack",
+          "g": 450,
+          "retail": 800,
+          "trade": 745,
+          "offer": 18,
+          "extra": 0
+        },
+        {
+          "id": "std-7",
+          "name": "Supreme Tea Bag Pack",
+          "g": 250,
+          "retail": 480,
+          "trade": 445,
+          "offer": 12,
+          "extra": 0
+        },
+        {
+          "id": "std-8",
+          "name": "Sufi Soap Care Beauty Bar",
+          "g": 140,
+          "retail": 140,
+          "trade": 128,
+          "offer": 4,
+          "extra": 0
+        },
+        {
+          "id": "std-9",
+          "name": "Tibet Snow Luxury Soap",
+          "g": 125,
+          "retail": 110,
+          "trade": 98,
+          "offer": 3,
+          "extra": 0
+        }
+      ],
+      "notes": [
+        "Standard rate list for M.A Firoz & Company.",
+        "Formulas: Net = Trade - Offer, Plus 2.5% = Net * 1.025, Plus 0.5% = Net + (Plus 2.5% * 0.005)."
+      ]
+    },
+    "pr": {
+      "items": [
+        {
+          "id": "pr-1",
+          "name": "Malka Everyday Tea Danedar",
+          "g": 900,
+          "retail": 1500,
+          "trade": 1390,
+          "offer": 30,
+          "extra": 15
+        },
+        {
+          "id": "pr-2",
+          "name": "Malka Everyday Tea Danedar",
+          "g": 450,
+          "retail": 780,
+          "trade": 720,
+          "offer": 16,
+          "extra": 8
+        },
+        {
+          "id": "pr-3",
+          "name": "Malka Premium Leaf Tea",
+          "g": 400,
+          "retail": 700,
+          "trade": 650,
+          "offer": 15,
+          "extra": 5
+        },
+        {
+          "id": "pr-4",
+          "name": "Special PR Blend A-Grade",
+          "g": 1000,
+          "retail": 1800,
+          "trade": 1670,
+          "offer": 45,
+          "extra": 20
+        },
+        {
+          "id": "pr-5",
+          "name": "Special PR Blend Half Pack",
+          "g": 500,
+          "retail": 920,
+          "trade": 855,
+          "offer": 22,
+          "extra": 10
+        },
+        {
+          "id": "pr-6",
+          "name": "Malka Dishwash Bar Special",
+          "g": 250,
+          "retail": 120,
+          "trade": 105,
+          "offer": 3,
+          "extra": 2
+        }
+      ],
+      "notes": [
+        "Rate List PR with promotional trade offers.",
+        "Formulas: Net = Trade - Offer - Extra, Pur = Net * 0.945, Plus 0.5% = Net * 1.005, Plus 1% = Pur * 1.01, Plus 1.5% = Pur * 1.015."
+      ]
+    }
+  },
+  "entries": [
+    {
+      "id": "imp-ent-1795243520062-0",
+      "book": "soap",
+      "date": "2026-01-10",
+      "party": "PURCHASE",
+      "ref": "346087.55",
+      "narr": "PURCHASE",
+      "debit": 0,
+      "credit": 343172.72,
+      "ts": 1795243520062
+    },
+    {
+      "id": "imp-ent-1795243520062-1",
+      "book": "soap",
+      "date": "2026-01-30",
+      "party": "PURCHASE",
+      "ref": "429876.53",
+      "narr": "PURCHASE",
+      "debit": 0,
+      "credit": 773049.25,
+      "ts": 1795243520063
+    },
+    {
+      "id": "imp-ent-1795243520062-2",
+      "book": "soap",
+      "date": "2026-01-30",
+      "party": "PURCHASE",
+      "ref": "",
+      "narr": "PURCHASE",
+      "debit": 0,
+      "credit": 773049.25,
+      "ts": 1795243520064
+    },
+    {
+      "id": "imp-ent-1795243520062-3",
+      "book": "soap",
+      "date": "2025-12-21",
+      "party": "claim nov-25",
+      "ref": "",
+      "narr": "claim nov-25",
+      "debit": 0,
+      "credit": 773049.25,
+      "ts": 1795243520065
+    },
+    {
+      "id": "imp-ent-1795243520062-4",
+      "book": "soap",
+      "date": "2025-12-31",
+      "party": "claim nov-25",
+      "ref": "",
+      "narr": "claim nov-25",
+      "debit": 0,
+      "credit": 768559.25,
+      "ts": 1795243520066
+    },
+    {
+      "id": "imp-ent-1795243520062-5",
+      "book": "soap",
+      "date": "2026-02-11",
+      "party": "paid on line",
+      "ref": "",
+      "narr": "paid on line",
+      "debit": 0,
+      "credit": 765269.25,
+      "ts": 1795243520067
+    },
+    {
+      "id": "imp-ent-1795243520062-6",
+      "book": "soap",
+      "date": "2026-03-24",
+      "party": "paid on line",
+      "ref": "",
+      "narr": "paid on line",
+      "debit": 0,
+      "credit": 465269.25,
+      "ts": 1795243520068
+    },
+    {
+      "id": "imp-ent-1795243520062-7",
+      "book": "soap",
+      "date": "2026-02-28",
+      "party": "claim JAN-26",
+      "ref": "",
+      "narr": "claim JAN-26",
+      "debit": 0,
+      "credit": 15269.25,
+      "ts": 1795243520069
+    },
+    {
+      "id": "imp-ent-1795243520062-8",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "Invoice Return",
+      "ref": "",
+      "narr": "Invoice Return",
+      "debit": 0,
+      "credit": 9759.25,
+      "ts": 1795243520070
+    },
+    {
+      "id": "imp-ent-1795243520062-9",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "0.1% ntn 4250167066843",
+      "ref": "",
+      "narr": "0.1% ntn 4250167066843",
+      "debit": 0,
+      "credit": 2480.8500000000004,
+      "ts": 1795243520071
+    },
+    {
+      "id": "imp-ent-1795243520062-10",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "Invoice Return",
+      "ref": "",
+      "narr": "Invoice Return",
+      "debit": 149037.88,
+      "credit": 151511.45,
+      "ts": 1795243520072
+    },
+    {
+      "id": "imp-ent-1795243520062-11",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "0.1% ntn 4250167066843",
+      "ref": "",
+      "narr": "0.1% ntn 4250167066843",
+      "debit": 149189.4,
+      "credit": 151.52,
+      "ts": 1795243520073
+    },
+    {
+      "id": "imp-ent-1795243520062-12",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "SALMAN KS 9383",
+      "ref": "",
+      "narr": "SALMAN KS 9383",
+      "debit": 156467.84,
+      "credit": 7278.44,
+      "ts": 1795243520074
+    },
+    {
+      "id": "imp-ent-1795243520062-13",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "0.1% ntn 4250167066843",
+      "ref": "",
+      "narr": "0.1% ntn 4250167066843",
+      "debit": 156475.12,
+      "credit": 7.28,
+      "ts": 1795243520075
+    },
+    {
+      "id": "imp-ent-1795243520062-14",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "Invoice Return",
+      "ref": "",
+      "narr": "Invoice Return",
+      "debit": 174672.28,
+      "credit": 18197.16,
+      "ts": 1795243520076
+    },
+    {
+      "id": "imp-ent-1795243520062-15",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "0.1% ntn 4250167066843",
+      "ref": "",
+      "narr": "0.1% ntn 4250167066843",
+      "debit": 174690.48,
+      "credit": 18.2,
+      "ts": 1795243520077
+    },
+    {
+      "id": "imp-ent-1795243520062-16",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "ZAKIR KHAN JY6435",
+      "ref": "",
+      "narr": "ZAKIR KHAN JY6435",
+      "debit": 274770.56,
+      "credit": 100080.08,
+      "ts": 1795243520078
+    },
+    {
+      "id": "imp-ent-1795243520062-17",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "0.1% ntn 4250167066843",
+      "ref": "",
+      "narr": "0.1% ntn 4250167066843",
+      "debit": 274870.65,
+      "credit": 100.09,
+      "ts": 1795243520080
+    },
+    {
+      "id": "imp-ent-1795243520063-18",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "SALMAN KS 9383",
+      "ref": "",
+      "narr": "SALMAN KS 9383",
+      "debit": 620612.46,
+      "credit": 345741.81,
+      "ts": 1795243520081
+    },
+    {
+      "id": "imp-ent-1795243520063-19",
+      "book": "soap",
+      "date": "2026-04-02",
+      "party": "0.1% ntn 4250167066843",
+      "ref": "",
+      "narr": "0.1% ntn 4250167066843",
+      "debit": 620958.22,
+      "credit": 345.76,
+      "ts": 1795243520082
+    },
+    {
+      "id": "imp-ent-1795243520063-20",
+      "book": "soap",
+      "date": "2026-08-13",
+      "party": "CLAIM",
+      "ref": "",
+      "narr": "CLAIM",
+      "debit": 628528,
+      "credit": 7569.78,
+      "ts": 1795243520083
+    },
+    {
+      "id": "imp-ent-1795243520063-21",
+      "book": "soap",
+      "date": "2026-08-19",
+      "party": "PURCHASE SI260819006",
+      "ref": "207511.8",
+      "narr": "PURCHASE SI260819006",
+      "debit": 0,
+      "credit": 207511.8,
+      "ts": 1795243520084
+    },
+    {
+      "id": "imp-ent-1795243520063-22",
+      "book": "soap",
+      "date": "2026-08-28",
+      "party": "PAID TO COMPANY",
+      "ref": "",
+      "narr": "PAID TO COMPANY",
+      "debit": 0,
+      "credit": 207511.8,
+      "ts": 1795243520085
+    },
+    {
+      "id": "imp-ent-1795243520063-23",
+      "book": "soap",
+      "date": "2026-09-01",
+      "party": "PURCHASE SI260901007",
+      "ref": "266093.07",
+      "narr": "PURCHASE SI260901007",
+      "debit": 0,
+      "credit": 273604.87,
+      "ts": 1795243520086
+    },
+    {
+      "id": "imp-ent-1795243520063-24",
+      "book": "soap",
+      "date": "2026-09-10",
+      "party": "PAID TO COMPANY",
+      "ref": "",
+      "narr": "PAID TO COMPANY",
+      "debit": 0,
+      "credit": 273604.87,
+      "ts": 1795243520087
+    },
+    {
+      "id": "imp-ent-1795243520063-25",
+      "book": "soap",
+      "date": "2026-09-12",
+      "party": "PAID TO COMPANY",
+      "ref": "",
+      "narr": "PAID TO COMPANY",
+      "debit": 0,
+      "credit": 223604.87,
+      "ts": 1795243520088
+    },
+    {
+      "id": "imp-ent-1795243520063-26",
+      "book": "soap",
+      "date": "2026-09-21",
+      "party": "PURCHASE SI260921006",
+      "ref": "18197.16",
+      "narr": "PURCHASE SI260921006",
+      "debit": 0,
+      "credit": 18802.03,
+      "ts": 1795243520089
+    },
+    {
+      "id": "imp-ent-1795243520063-27",
+      "book": "soap",
+      "date": "2026-09-21",
+      "party": "PURCHASE SI260921005",
+      "ref": "152633.12",
+      "narr": "PURCHASE SI260921005",
+      "debit": 0,
+      "credit": 171435.15,
+      "ts": 1795243520090
+    },
+    {
+      "id": "imp-ent-1795243520063-28",
+      "book": "soap",
+      "date": "2026-10-02",
+      "party": "PAID TO COMPANY",
+      "ref": "",
+      "narr": "PAID TO COMPANY",
+      "debit": 0,
+      "credit": 171435.15,
+      "ts": 1795243520091
+    }
+  ],
+  "bills": [],
+  "cheques": []
+}
